@@ -1,0 +1,110 @@
+"id","var_no","variety","identity","age_total","manner_acquisition","manner_school","age_acquisition_speaking","age_acquisition_listening","age_acquisition_reading","age_acquisition_writing","age_environment_home","age_environment_school","age_environment_work","age_environment_social","age_environment_online","proficiency_speaking","proficiency_listening","proficiency_writing","proficiency_reading","accent_strength"
+31,"1","Mainstream American English","7","19","At home,At school,At work,Socially,On my own,Through immersion (e.g., moving to a new place)","Elementary school,Middle school,High school,Undergraduate degree,Graduate degree","2","0","4","5","0","3","16","5","13",7,7,7,7,7
+31,"2","Bostonian accent","3","9","At home,Socially","None","100","5","100","100","10","100","100","10","100",2,5,NA,NA,1
+32,"1","standard american english ",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+33,"1","Mainstream American English",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+34,"1","casual american english","7","8","At school,At work,Socially","High school,Undergraduate degree","10","10","11","12","13","12","15","13","13",7,7,7,7,5
+34,"2","standard american english","5","18","At home,At school,At work,Socially,On my own","Elementary school,Middle school,High school,Undergraduate degree","2","2","5","5","2","6","15","6","10",7,7,7,7,NA
+35,"1","Standard American English",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+36,"1","English",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+37,"1","English",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+38,"1","american?",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+39,"1","Black","3","5","Socially","None","13","8","100","100","13","13","100","13","13",4,3,3,3,4
+39,"2","Standard American English","7","18","At home","Elementary school,Middle school,High school","3","2","4","4","2","4","16","4","5",7,7,7,7,4
+40,"1","mainstream American English",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+41,"1","Northeast ","7","19","At home","Elementary school,Middle school,High school","2","4","7","7","1","7","15","7","14",7,7,NA,NA,NA
+41,"2","Boston","6","19","Socially","High school","6","4","7","7","1","7","15","9","14",7,7,NA,NA,4
+42,"1","standard american english","7","19","At home","Elementary school,Middle school,High school,Undergraduate degree","1","1","3","3","1","3","16","1","10",7,7,7,7,4
+42,"2","mainstream american english","7","19","At home","Elementary school,Middle school,High school,Undergraduate degree","1","1","3","3","1","3","16","1","10",7,7,7,7,4
+43,"1","standard american english ","7","18","At home,On my own","None",NA,NA,NA,NA,NA,NA,NA,NA,NA,5,5,6,6,1
+43,"2","mainstream american english","7","18","At home,On my own","None",NA,NA,NA,NA,NA,NA,NA,NA,NA,5,5,6,6,1
+44,"1","Long Island",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+45,"1","British English","7","19","At home","Elementary school,High school","2","3","4","4","2","2","14","2","13",6,6,7,6,NA
+45,"2","American English","3","6","At school","Elementary school,Middle school,Undergraduate degree","5","5","5","5","100","5","100","6","100",4,5,4,5,1
+46,"1","standard american english",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+47,"1","Standard American English","7",NA,"At home,At school,At work,Socially,On my own","Elementary school,Middle school,High school,Undergraduate degree","1","0","2","2",NA,NA,NA,NA,NA,7,7,7,7,7
+47,"2","African American Vernacular English","5",NA,"At school,Socially,On my own","Elementary school,Middle school,High school","11","0","10","14",NA,NA,NA,NA,NA,7,7,7,7,3
+48,"1","Northeast","5","21","At home,At school,Socially","Elementary school,Middle school,High school,Undergraduate degree","1","1","4","4","2","4","17","5","13",6,6,6,6,4
+48,"2","African American Vernacular English","4","18","At home,At school,At work,Socially","Elementary school,Middle school,High school,Undergraduate degree","4","2","4","8","5","5","17","5","13",5,5,4,5,4
+49,"1","Standard American English",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+50,"1","Standard American English",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+51,"1","New Jersey dialect",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+52,"1","Standard American English","6","19","At home,At school,At work,Socially,On my own","Elementary school,Middle school,High school,Undergraduate degree","3","1","4","4","3","5","14","5","10",7,7,7,7,1
+52,"2","I use words that people from Massachusetts use","6","19","At home,At school,At work,Socially,Through immersion (e.g., moving to a new place)","None","3","1","4","4","3","5","14","5","10",7,7,NA,7,3
+53,"1","Standard American Englush","7","16","At home","Elementary school,Middle school,High school,Undergraduate degree","2","2","5","6","2","6","17","2","12",7,7,7,7,3
+53,"2","Mainstream American English","7","16","At home","Elementary school,Middle school,High school,Undergraduate degree","2","2","5","6","2","6","17","2","12",7,7,7,7,3
+54,"1","standard english","4","18","At home,At school","Elementary school,Middle school,High school","1","1","2","5","1","5","14","5","10",7,7,7,7,5
+54,"2","mainstream english","4","18","At home,At school","Elementary school,Middle school,High school","1","1","2","5","1","5","14","5","10",7,7,7,7,5
+55,"1","New York",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+56,"1","standard american english",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+57,"1","Standard American English","7","19","At home,At school,At work,Socially,On my own","Elementary school,Middle school,High school,Undergraduate degree","1","1","4","4","1","3","12","1","7",6,6,7,7,7
+57,"2","Mainstream American English","6","19","At home,At school,At work,Socially,On my own","Elementary school,Middle school,High school,Undergraduate degree","1","1","4","4","1","3","12","1","7",6,6,7,7,7
+59,"1","Mainstream American English","5","17","At home,At school,Socially,On my own","Elementary school","5","3","7","8","3","5","16","5","17",6,6,6,6,3
+59,"2","Standard American English","4","17","At home,At school,Socially,On my own","Middle school,High school,Undergraduate degree,Graduate degree","5","3","8","8","3","5","16","5","17",6,6,6,6,3
+61,"1","Californian but not valley girl",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+1,"1","English","7","16","At school","Elementary school,Middle school,High school,Undergraduate degree","3","3","3","4","3","3","100","3","12",7,7,7,7,1
+1,"2","Spanish","5","19","At home","None","1","0","2","4","1","100","100","1","100",6,6,5,6,NA
+2,"1","english","7","18","At home","Elementary school,Middle school,High school,Undergraduate degree","1","0","4","5","1","4","12","4","12",7,7,7,7,NA
+2,"2","spanish","5","7","At school","Middle school,High school,Undergraduate degree","11","11","11","11","100","11","14","14","14",5,5,3,4,NA
+3,"1","Spanish","7","19","At home,Socially,On my own (e.g., Duolingo, self-study)","None","1","1","8","8","1","5","16","5","7",6,7,6,7,1
+3,"2","English","7","19","At home,At school,Socially","Elementary school,Middle school,High school,Undergraduate degree","5","5","6","6","5","5","16","5","7",7,7,7,7,1
+4,"1","Spanish","7","18","At home","Elementary school","1","1","10","12","1","1","100","1","15",6,6,5,6,NA
+4,"2","English","7","18","At school","Elementary school,Middle school,High school,Undergraduate degree","1","1","8","8","1","1","100","1","15",7,7,7,7,NA
+5,"1","English","7","19","At home,At school,At work","Elementary school,Middle school,High school,Undergraduate degree","3","1","3","3","1","3","15","4","8",6,7,6,7,NA
+5,"2","Spanish","5","19","At home,Socially","None","3","1","3","3","1","12","100","4","100",5,6,5,5,NA
+6,"1","Spanish","5","19","At home","High school,Undergraduate degree","1","1","9","12","1","14","16","1","10",6,6,6,6,NA
+6,"2","English","7","19","At home","Elementary school,Middle school,High school,Undergraduate degree","1","1","6","6","1","1","16","1","10",7,7,7,7,NA
+7,"1","English","7","19","At home,At school,Socially","Elementary school,Middle school,High school,Undergraduate degree","1","1","5","5","1","1","100","1","1",7,7,5,7,NA
+7,"2","Spanish","7","19","At home,At school,Socially","Middle school,High school","1","1","10","10","1","5","100","7","16",5,7,5,5,1
+8,"1","english","6","19","At home","Elementary school","3","1","3","5","2","5","18","3","11",5,6,6,5,1
+8,"2","spanish","4","19","At home","Middle school","3","1","3","7","2","12","18","3","11",5,6,4,5,1
+9,"1","English","7","15","At school,Socially","Elementary school,Middle school,High school,Undergraduate degree","3","3","5","5","100","5","100","5","13",7,7,7,7,1
+9,"2","spanish","7","18","At home,Socially","High school,Undergraduate degree","1","1","12","12","0","15","100","1","13",7,7,6,7,NA
+10,"1","spanish","6","20","At home","None","1","0","3","3","1","3","17","5","9",6,7,6,6,NA
+10,"2","english","7","20","At school","Elementary school,Middle school,High school,Undergraduate degree","1","0","3","3","1","5","16","5","9",7,7,7,7,NA
+11,"1","english","7","18","At home","Elementary school,Middle school,High school,Undergraduate degree","3","1","4","4","2","2","16","2","2",7,7,7,7,1
+11,"2","spanish","6","18","At home","None","6","1","8","9","2","12","16","12","15",6,6,4,4,3
+12,"1","English","7","18","At home,At school,Socially","Elementary school,Middle school,High school,Undergraduate degree","1","0","2","4","0","3","16","4","11",7,5,7,5,1
+12,"2","Spanish","5","18","At home,At school,Socially","High school","1","0","5","7","0","13","16","4","14",6,4,5,4,NA
+13,"1","Spanish","7","18","At home,At school,Socially","Elementary school,Middle school,High school","1","1","4","4","1","4","100","1","12",7,7,7,7,1
+13,"2","English","6","16","At home,At school,Socially","Elementary school,Middle school,High school,Undergraduate degree","1","1","5","5","4","6","100","6","12",7,7,7,7,NA
+13,"3","Italian","4","4","At school","High school","14","14","14","14","100","14","100","14","100",4,5,4,6,3
+14,"1","English","7","17","At home,At school,At work,Socially,On my own (e.g., Duolingo, self-study),Through immersion (e.g., moving to a new place, studying abroad)","Elementary school,Middle school,High school,Undergraduate degree","5","3","5","5","5","5","15","6","12",7,7,7,6,NA
+14,"2","Spanish","6","16","At home,At school,At work,Socially,On my own (e.g., Duolingo, self-study),Through immersion (e.g., moving to a new place, studying abroad)","High school,Undergraduate degree","3","5","5","5","6","6","16","6","12",6,7,6,6,4
+14,"3","Portuguese ","3","3","At home,On my own (e.g., Duolingo, self-study)","None","16","14","17","18","16","16","16","16","16",4,4,3,4,1
+15,"1","English","7","17","At home,At school,Socially","Elementary school,Middle school,High school,Undergraduate degree","1","1","5","5","2","5","15","5","15",6,6,6,6,1
+15,"2","Spanish","5","14","At home,At school,Socially,On my own (e.g., Duolingo, self-study),Through immersion (e.g., moving to a new place, studying abroad)","Elementary school,Middle school,High school","7","5","7","7","5","6","15","11","16",3,3,4,4,4
+16,"1","English","7","19","At home","Elementary school,Middle school,High school,Undergraduate degree","1","1","5","5","1","3","16","1","8",7,7,7,7,1
+16,"2","Portuguese","6","19","At home","None","1","1","7","7","1","100","100","1","8",7,7,6,7,1
+16,"3","spanish","5","13","At school","Elementary school,Middle school,High school,Undergraduate degree","7","7","7","7","100","7","16","16","8",5,6,5,6,4
+17,"1","English","7","19","At home","Elementary school,Middle school,High school,Undergraduate degree,Graduate degree","100","100","95","95","0","5","18","3","11",7,7,7,7,1
+17,"2","Spanish","6","19","At home","None","95","95","80","75","0","5","100","10","15",6,7,3,3,4
+18,"1","English","7","19","At home,At school,Socially","Elementary school,Middle school,High school,Undergraduate degree","1","0","5","5","0","5","17","3","10",7,7,5,7,1
+18,"2","Spanish","5","5","At school,Socially,On my own (e.g., Duolingo, self-study),Through immersion (e.g., moving to a new place, studying abroad)","High school,Undergraduate degree","14","14","14","14","100","14","17","16","16",6,7,4,5,3
+19,"1","english","7","20","At home","Elementary school,Middle school,High school,Undergraduate degree","1","1","4","4","1","1","1","1","1",7,7,7,7,1
+19,"2","spanish","6","20","At home,At school","High school","1","1","7","7","1","10","16","1","10",6,6,5,6,4
+20,"1","English","7","18","At home","Elementary school,Middle school,High school,Undergraduate degree","0","0","0","0","0","5","16","0","0",7,7,7,7,1
+20,"2","Spanish","5","18","At home,At school","Elementary school,Middle school,High school","0","0","0","0","0","5","100","0","0",4,6,4,5,4
+21,"1","spanish","7","19","At home,Socially","Middle school,High school","1","0","5","5","0","4","16","2","10",7,7,6,6,5
+21,"2","English","7","15","At school","Elementary school,Middle school,High school,Undergraduate degree,Graduate degree","4","4","5","5","15","4","16","5","10",6,7,6,6,3
+22,"1","Spanish ","7","20","At home","Elementary school,Middle school,High school","2","2","4","4","1","3","100","3","10",7,7,7,7,NA
+22,"2","English ","7","5","At school,At work,Socially,Through immersion (e.g., moving to a new place, studying abroad)","High school","12","11","12","15","16","16","16","16","15",6,6,7,7,NA
+23,"1","English ","7","21","At home,At school,Socially","Elementary school,Middle school,High school,Undergraduate degree","4","3","5","5","4","5","19","5","15",6,7,7,7,NA
+23,"2","Spanish ","4","11","At home,At school,Socially","Middle school,High school","10","5","14","14","10","14","100","14","100",4,7,3,5,3
+24,"1","English","6","19","At home","Elementary school,Middle school,High school,Undergraduate degree","2","1","4","5","2","5","5","5","8",6,6,6,6,1
+24,"2","Spanish","4","15","At home,At school","Middle school","4","4","4","4","4","13","18","6","12",4,5,4,5,3
+25,"1","English and Spanish","6","19","At home,At school,Socially","Elementary school,Middle school,High school,Undergraduate degree","2","2","3","3","1","3","3","3","5",6,6,6,6,4
+25,"2","Spanish","6","19","At home,Socially",NA,"2","2","4","4","1","4","15","4","13",5,6,5,5,5
+26,"1","spanish","7","20","At home,Socially","Elementary school","1","1","5","5","1","5","16","1","12",6,6,6,6,5
+26,"2","english","7","14","At school,At work,Socially","Elementary school,Middle school,High school","6","5","6","6","6","5","15","5","12",6,6,6,6,3
+27,"1","Spanish","7","19","At home,At school","Elementary school,Middle school","1","1","1","1","1","1","1","3","11",7,7,7,7,NA
+27,"2","English","6","13","At school,Socially,On my own (e.g., Duolingo, self-study),Through immersion (e.g., moving to a new place, studying abroad)","High school,Undergraduate degree","7","5","6","7","100","6","16","7","11",6,6,6,6,5
+28,"1","English","7","19","At home","Elementary school","3","3","3","4","4","4","4","4","4",7,7,6,6,1
+28,"2","Telugu","7","19","At home","None","1","1","1","1","1","100","100","1","100",6,6,3,3,1
+28,"3","Spanish","6","9","At school","Middle school","10","10","10","10","100","10","100","10","10",5,5,5,5,1
+29,"1","English","7","19","At home","Elementary school,Middle school,High school,Undergraduate degree","2","2","5","5","2","5","5","5","5",7,7,7,7,NA
+29,"2","Spanish","5","19","At home","None","7","7","7","100","7","100","100","100","100",5,7,3,7,NA
+29,"3","French","2","7","At school","High school","15","15","15","16","100","14","100","17","17",4,6,3,7,5
+30,"1","English","7","19","At home,At school,At work,Socially,On my own (e.g., Duolingo, self-study)","Middle school,High school,Undergraduate degree","1","1","4","5","4","5","17","9","10",7,7,7,7,7
+30,"2","Spanish","4","19","At home,At school,At work,Socially,On my own (e.g., Duolingo, self-study)","Middle school,High school,Undergraduate degree","2","1","4","5","4","5","17","9","10",3,6,4,5,NA
+58,"1","english ","7","21","At home,At school,At work,Socially","Elementary school,Middle school,High school,Undergraduate degree,Graduate degree","1","1","1","1","1","1","1","1","1",7,7,NA,NA,7

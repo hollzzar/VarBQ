@@ -1,0 +1,61 @@
+"id","group","var_count","demo_age","demo_gender","demo_eth","demo_race","demo_maternal_edu","demo_maternal_edu_lab","demo_country_origin","demo_country_education","us_state_origin","us_state_other","int_country_1","int_country_2","int_country_3","int_length_1","int_length_2","int_length_3","int_purpose_1","int_purpose_2","int_purpose_3"
+1,"multilingual",2,19,"Woman","Hispanic or Latino","",14,"Undergraduate degree (Associate)","United States of America","United States of America","Massachusetts","Texas",NA,NA,NA,NA,NA,NA,NA,NA,NA
+2,"multilingual",2,18,"Woman","Not Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+3,"multilingual",2,19,"Woman","Hispanic or Latino","",12,"High school","Colombia","United States of America",NA,NA,"United States of America","Colombia",NA,16,3,NA,"Home","Home,Family",NA
+4,"multilingual",2,18,"Non-binary","Hispanic or Latino","",12,"High school","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+5,"multilingual",2,19,"Man","Hispanic or Latino","",22,"Graduate degree (Doctorate)","United States of America","United States of America","New York",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+6,"multilingual",2,19,"Woman","Not Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+7,"multilingual",2,19,"Woman","Hispanic or Latino","",12,"High school","United States of America","United States of America","New York",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+8,"multilingual",2,19,"Woman","Hispanic or Latino","",12,"High school","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+9,"multilingual",2,18,"Woman","Hispanic or Latino","",12,"High school","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+10,"multilingual",2,20,"Woman","Hispanic or Latino","Middle Eastern or North African",18,"Graduate degree (Master)","United States of America","United States of America","Rhode Island",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+11,"multilingual",2,18,"Woman","Hispanic or Latino","White",12,"High school","United States of America","United States of America","Connecticut","Indiana",NA,NA,NA,NA,NA,NA,NA,NA,NA
+12,"multilingual",2,18,"Woman","Hispanic or Latino","",12,"High school","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+13,"multilingual",3,18,"Woman","Hispanic or Latino","",18,"Graduate degree (Master)","United States of America","United States of America","Unknown",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+14,"multilingual",3,19,"Woman","Hispanic or Latino","",12,"High school","United States of America","United States of America","Puerto Rico",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+15,"multilingual",2,18,"Man","Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","Connecticut",NA,"United States of America","Spain",NA,16.5833333333333,2.5,NA,"Home,Family","Other",NA
+16,"multilingual",3,19,"Woman","Not Hispanic or Latino","White",16,"Undergraduate degree (Bachelor)","Portugal","United States of America",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+17,"multilingual",2,19,"Woman","Hispanic or Latino","",12,"High school","United States of America","United States of America","Connecticut","New York","United States of America","Ecuador",NA,19.0833333333333,0.5,NA,"Home","Family",NA
+18,"multilingual",2,18,"Woman","Not Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+19,"multilingual",2,20,"Woman","Hispanic or Latino","",18,"Graduate degree (Master)","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+20,"multilingual",2,18,"Woman","Hispanic or Latino","Black or African American",16,"Undergraduate degree (Bachelor)","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+21,"multilingual",2,19,"Woman","Hispanic or Latino","",12,"High school","United States of America","United States of America","Connecticut","Illinois",NA,NA,NA,NA,NA,NA,NA,NA,NA
+22,"multilingual",2,20,"Woman","Hispanic or Latino","",12,"High school","Colombia","Colombia",NA,NA,"United States of America","Colombia",NA,4,16,NA,"Home,School or study abroad program","Home",NA
+23,"multilingual",2,21,"Woman","Hispanic or Latino","American Indian or Alaska Native, Black or African American, White",18,"Graduate degree (Master)","United States of America","United States of America","Massachusetts",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+24,"multilingual",2,19,"Woman","Hispanic or Latino","",12,"High school","United States of America","United States of America","New York",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+25,"multilingual",2,19,"Woman","Hispanic or Latino","",12,"High school","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+26,"multilingual",2,20,"Woman","Hispanic or Latino","",16,"Undergraduate degree (Bachelor)","United States of America","United States of America","New York",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+27,"multilingual",2,19,"Woman","Hispanic or Latino","",12,"High school","Colombia","Colombia",NA,NA,"United States of America","Colombia",NA,5.25,14.6666666666667,NA,"Home","Home",NA
+28,"multilingual",3,19,"Woman","Not Hispanic or Latino","Asian",18,"Graduate degree (Master)","United States of America","United States of America","Massachusetts",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+29,"multilingual",3,19,"Man","Hispanic or Latino","Asian",18,"Graduate degree (Master)","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+30,"multilingual",2,19,"Man","Hispanic or Latino","",18,"Graduate degree (Master)","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+31,"monolingual",2,19,"Woman","Not Hispanic or Latino","White",16,"Undergraduate degree (Bachelor)","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+32,"monolingual",1,19,"Woman","Not Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","New Jersey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+33,"monolingual",1,18,"Woman","Not Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","Massachusetts",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+34,"monolingual",2,18,"Woman","Not Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","New Jersey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+35,"monolingual",1,18,"Woman","Not Hispanic or Latino","White",12,"High school","United States of America","United States of America","Massachusetts",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+36,"monolingual",1,18,"Woman","Not Hispanic or Latino","White",12,"High school","United States of America","United States of America","Ohio",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+37,"monolingual",1,18,"Woman","Not Hispanic or Latino","White",14,"Undergraduate degree (Associate)","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+38,"monolingual",1,20,"Woman","Not Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","Connecticut","Florida",NA,NA,NA,NA,NA,NA,NA,NA,NA
+39,"monolingual",2,18,"Man","Not Hispanic or Latino","White",12,"High school","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+40,"monolingual",1,19,"Woman","Not Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+41,"monolingual",2,19,"Woman","Not Hispanic or Latino","White",12,"High school","United States of America","United States of America","Massachusetts",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+42,"monolingual",2,19,"Woman","Not Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","New York",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+43,"monolingual",2,18,"Woman","Not Hispanic or Latino","White",16,"Undergraduate degree (Bachelor)","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+44,"monolingual",1,19,"Woman","Not Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","New York",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+45,"monolingual",2,19,"Woman","Not Hispanic or Latino","White",14,"Undergraduate degree (Associate)","United Kingdom of Great Britain and Northern Ireland","United Kingdom of Great Britain and Northern Ireland",NA,NA,"United Kingdom of Great Britain and Northern Ireland","United States of America","Australia",14,5,0.333333333333333,"Home","Home","Tourism"
+46,"monolingual",1,18,"Woman","Not Hispanic or Latino","White",16,"Undergraduate degree (Bachelor)","United States of America","United States of America","Washington",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+47,"monolingual",2,19,"Woman","Not Hispanic or Latino","Black or African American",16,"Undergraduate degree (Bachelor)","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+48,"monolingual",2,21,"Woman","Hispanic or Latino","",12,"High school","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+49,"monolingual",1,18,"Woman","Not Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","Connecticut","Nevada",NA,NA,NA,NA,NA,NA,NA,NA,NA
+50,"monolingual",1,18,"Woman","Not Hispanic or Latino","Black or African American, White",14,"Undergraduate degree (Associate)","United States of America","United States of America","Massachusetts",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+51,"monolingual",1,19,"Woman","Not Hispanic or Latino","White",16,"Undergraduate degree (Bachelor)","United States of America","United States of America","New Jersey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+52,"monolingual",2,19,"Woman","Not Hispanic or Latino","Middle Eastern or North African, White",16,"Undergraduate degree (Bachelor)","United States of America","United States of America","Massachusetts",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+53,"monolingual",2,18,"Woman","Not Hispanic or Latino","White",16,"Undergraduate degree (Bachelor)","United States of America","United States of America","California",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+54,"monolingual",2,18,"Woman","Not Hispanic or Latino","White",16,"Undergraduate degree (Bachelor)","United States of America","United States of America","New York",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+55,"monolingual",1,19,"Man","Not Hispanic or Latino","White",16,"Undergraduate degree (Bachelor)","United States of America","United States of America","Connecticut","Louisiana",NA,NA,NA,NA,NA,NA,NA,NA,NA
+56,"monolingual",1,19,"Woman","Not Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","Vermont",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+57,"monolingual",2,19,"Woman","Hispanic or Latino","White",16,"Undergraduate degree (Bachelor)","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+58,"monolingual",1,21,"Woman","Not Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","Massachusetts",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+59,"monolingual",2,19,"Woman","Not Hispanic or Latino","White",18,"Graduate degree (Master)","United States of America","United States of America","Connecticut",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+61,"monolingual",1,20,"Man","Not Hispanic or Latino","American Indian or Alaska Native, White",22,"Graduate degree (Doctorate)","United States of America","United States of America","California",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA

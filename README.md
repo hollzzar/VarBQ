@@ -1,38 +1,53 @@
 This readme file was generated on 2026-08-10 by Holly Zaharchuk.
+
 Last updated on 2026-12-17 by Holly Zaharchuk.
 
 # GENERAL INFO
 
 Official study name: Variation in bilingual cue use
+
 Internal study name: VarBQ (**Var**iation in **B**ilingual cue [**Q**] use); Abby's honors thesis
+
 IRB number: X25-0420
+
 Funding sources/grants: None
 
 ## Contacts
 
 Name: Holly Zaharchuk
+
 Role: Postdoc
+
 Contributions: Conceptualization; Methodology; Software; Validation; Formal analysis; Investigation; Data Curation; Writing - Review & Editing; Visualization; Supervision; Project administration
-Email/Contact info: holly.zaharchuk@uconn.edu; h.zaharchuk@gmail.com
+
+Email/Contact info: holly.zaharchuk@uconn.edu
 
 Name: Abaigeal (Abby) Harding
+
 Role: RA, honors student
+
 Contributions: Conceptualization; Methodology; Validation; Writing - Original Draft; Visualization
+
 Email/Contact info: abaigeal.harding@uconn.edu
 
 ## Data collection information
 
 Date of data collection: 2025-11-03 to 2026-03-03
+
 Location of data collection: Online (Gorilla, Qualtrics)
 
 # SHARING / ACCESS INFO
 
 Can de-identified data (audio, behavioral, MRI) be shared? Yes (only behavioral collected)
+
 Are there any restrictions on sharing data? No
+
 Did any participants not agree to share data? N/A
 
 Links to publications that cite or use the data: None
+
 If data was derived from another source, link: N/A
+
 OSF link: None
 
 # DATA & FILE OVERVIEW
